@@ -1,0 +1,60 @@
+body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+header {
+    position: relative;
+    background: #222;
+    color: #fff;
+    padding: 1.5em 0 1em 0;
+    text-align: center;
+}
+header h1 {
+    margin: 0;
+    font-size: 2.2em;
+    letter-spacing: 2px;
+}
+header span {
+    font-size: 1.1em;
+    color: #90caf9;
+    display: block;
+    margin-top: 0.3em;
+}
+.carrito-icono {
+    position: absolute;
+    top: 1.5em;
+    right: 2em;
+    text-decoration: none;
+}
+.carrito-icono span {
+    font-size: 2em;
+}
+nav {
+    background: #1976d2;
+    padding: 0.5em 0;
+    text-align: center;
+}
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 1.5em;
+    font-weight: bold;
+}
+main { padding: 2em; }
+.catalogo { display: flex; flex-wrap: wrap; gap: 2em; justify-content: center; }
+.producto {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    width: 220px;
+    padding: 1em;
+    background: #fafafa;
+    text-align: center;
+    box-shadow: 0 2px 6px #0001;
+}
+.producto img { width: 100%; height: 140px; object-fit: cover; border-radius: 4px; }
+.producto h2 { font-size: 1.2em; margin: 0.5em 0; }
+.producto p { margin: 0.5em 0; }
+.producto .precio { color: #2196f3; font-weight: bold; font-size: 1.1em; }
+.producto button {
+    background: #2196f3; color: #fff; border: none; padding: 0.5em 1em;
+    border-radius: 4px; cursor: pointer; margin-top: 0.5em;
+}
+.producto button:hover { background: #1769aa; }
+footer { background: #333; color: #fff; text-align: center; padding: 1em 0; margin-top:2em; }
